@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Randhir Kumar — ML Portfolio</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #f9f9f7; color: #1a1a1a; }
+    a { color: #185FA5; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .container { max-width: 860px; margin: 3rem auto; padding: 0 1.5rem 4rem; }
+
+    /* Hero */
+    .hero { border-left: 3px solid #378ADD; padding-left: 1.25rem; margin-bottom: 2.5rem; }
+    .hero-name { font-size: 30px; font-weight: 600; letter-spacing: -0.5px; }
+    .hero-title { font-size: 15px; color: #555; margin-top: 5px; }
+    .hero-links { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 14px; }
+    .hero-links a { font-size: 13px; display: flex; align-items: center; gap: 5px; }
+
+    /* Section */
+    .section { margin-bottom: 2.5rem; }
+    .section-label { font-size: 11px; font-weight: 600; letter-spacing: 1.4px; text-transform: uppercase; color: #999; margin-bottom: 1rem; }
+    hr.divider { border: none; border-top: 1px solid #e8e8e4; margin-bottom: 2.5rem; }
+
+    /* About */
+    .about-text { font-size: 15px; line-height: 1.8; color: #444; }
+
+    /* Skills */
+    .skill-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 10px; }
+    .skill-card { background: #f1f0eb; border-radius: 8px; padding: 12px 14px; }
+    .skill-card-title { font-size: 12px; font-weight: 600; color: #666; margin-bottom: 8px; }
+    .tag-group { display: flex; flex-wrap: wrap; gap: 5px; }
+    .tag { font-size: 11px; padding: 3px 9px; border-radius: 20px; font-weight: 500; }
+    .tag-blue   { background: #E6F1FB; color: #0C447C; }
+    .tag-teal   { background: #E1F5EE; color: #085041; }
+    .tag-purple { background: #EEEDFE; color: #3C3489; }
+    .tag-amber  { background: #FAEEDA; color: #633806; }
+
+    /* Projects */
+    .proj-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+    .proj-card { background: #fff; border: 1px solid #e5e4de; border-radius: 12px; padding: 1.1rem 1.25rem; }
+    .proj-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; margin-bottom: 8px; }
+    .proj-name { font-size: 15px; font-weight: 600; }
+    .badge { font-size: 10px; padding: 2px 9px; border-radius: 20px; font-weight: 600; white-space: nowrap; }
+    .badge-nlp  { background: #E1F5EE; color: #085041; }
+    .badge-cls  { background: #EEEDFE; color: #3C3489; }
+    .badge-web  { background: #FAEEDA; color: #633806; }
+    .proj-desc { font-size: 13px; color: #555; line-height: 1.65; margin-bottom: 10px; }
+    .proj-tags  { display: flex; flex-wrap: wrap; gap: 4px; }
+
+    /* Education */
+    .edu-row { display: flex; gap: 14px; align-items: flex-start; }
+    .edu-icon { width: 38px; height: 38px; border-radius: 8px; background: #E6F1FB; display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-size: 20px; }
+    .edu-deg  { font-size: 14px; font-weight: 600; }
+    .edu-school { font-size: 13px; color: #555; }
+    .edu-year   { font-size: 12px; color: #999; margin-top: 2px; }
+
+    /* Certs */
+    .cert-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+    .cert-card { border: 1px solid #e5e4de; border-radius: 8px; padding: 12px 14px; display: flex; gap: 10px; align-items: flex-start; }
+    .cert-icon { font-size: 22px; flex-shrink: 0; }
+    .cert-name { font-size: 13px; font-weight: 600; }
+    .cert-by   { font-size: 12px; color: #999; }
+
+    /* Achievements */
+    .achieve-list { display: flex; flex-direction: column; gap: 10px; }
+    .achieve-item { display: flex; gap: 10px; font-size: 14px; color: #444; }
+    .achieve-item span.icon { font-size: 16px; flex-shrink: 0; }
+
+    /* Contact */
+    .contact-row { display: flex; flex-wrap: wrap; gap: 18px; }
+    .contact-item { display: flex; align-items: center; gap: 6px; font-size: 14px; color: #444; }
+
+    @media (max-width: 600px) {
+      .proj-grid, .skill-grid, .cert-grid { grid-template-columns: 1fr; }
+      .hero-name { font-size: 24px; }
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="hero-name">Randhir Kumar</div>
+    <div class="hero-title">B.Tech CSE · VFSTR · Machine Learning Enthusiast</div>
+    <div class="hero-links">
+      <a href="mailto:231fa04g23@gmail.com">✉ 231fa04g23@gmail.com</a>
+      <a href="tel:+919060780399">📞 +91-9060780399</a>
+      <a href="https://github.com/randhirg23" target="_blank">⌨ GitHub</a>
+      <a href="https://www.linkedin.com/in/randhirg23/" target="_blank">💼 LinkedIn</a>
+      <a href="https://leetcode.com/u/randhirg23/" target="_blank">🧩 LeetCode</a>
+    </div>
+  </div>
+
+  <!-- About -->
+  <div class="section">
+    <div class="section-label">About</div>
+    <p class="about-text">
+      Final-year B.Tech Computer Science student at Vignan's Foundation for Science, Technology & Research (VFSTR), with hands-on experience in NLP, fraud detection, and full-stack development. Skilled in building and evaluating ML models using Scikit-learn, with a strong foundation in data structures, algorithms, and core CS fundamentals. Passionate about solving real-world problems through machine learning and actively preparing for roles in AI/ML engineering.
+    </p>
+  </div>
+  <hr class="divider">
+
+  <!-- Skills -->
+  <div class="section">
+    <div class="section-label">Technical Skills</div>
+    <div class="skill-grid">
+      <div class="skill-card">
+        <div class="skill-card-title">Languages</div>
+        <div class="tag-group">
+          <span class="tag tag-blue">Python</span>
+          <span class="tag tag-blue">Java</span>
+          <span class="tag tag-blue">SQL</span>
+          <span class="tag tag-blue">JavaScript</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-card-title">ML / AI</div>
+        <div class="tag-group">
+          <span class="tag tag-teal">Scikit-learn</span>
+          <span class="tag tag-teal">Classification</span>
+          <span class="tag tag-teal">Feature Engineering</span>
+          <span class="tag tag-teal">Model Evaluation</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-card-title">Data</div>
+        <div class="tag-group">
+          <span class="tag tag-purple">NumPy</span>
+          <span class="tag tag-purple">Pandas</span>
+          <span class="tag tag-purple">Matplotlib</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-card-title">Tools & Infra</div>
+        <div class="tag-group">
+          <span class="tag tag-amber">Git</span>
+          <span class="tag tag-amber">GitHub</span>
+          <span class="tag tag-amber">MySQL</span>
+          <span class="tag tag-amber">MongoDB</span>
+          <span class="tag tag-amber">Postman</span>
+          <span class="tag tag-amber">Linux</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <hr class="divider">
+
+  <!-- Projects -->
+  <div class="section">
+    <div class="section-label">Projects</div>
+    <div class="proj-grid">
+
+      <div class="proj-card">
+        <div class="proj-head">
+          <div class="proj-name">Fake News Detection System</div>
+          <span class="badge badge-nlp">NLP</span>
+        </div>
+        <p class="proj-desc">Built an NLP pipeline using TF-IDF, tokenization, stemming, and stop-word removal. Trained and evaluated Logistic Regression, SVM, and Naive Bayes models. Measured performance using F1-score and confusion matrix analysis.</p>
+        <div class="proj-tags">
+          <span class="tag tag-blue">Python</span>
+          <span class="tag tag-teal">Scikit-learn</span>
+          <span class="tag tag-purple">TF-IDF</span>
+          <span class="tag tag-purple">NLP</span>
+        </div>
+      </div>
+
+      <div class="proj-card">
+        <div class="proj-head">
+          <div class="proj-name">Credit Card Fraud Detection</div>
+          <span class="badge badge-cls">Classification</span>
+        </div>
+        <p class="proj-desc">Developed an ML model to detect fraudulent transactions from highly imbalanced datasets. Applied feature preprocessing, data balancing techniques, and compared multiple classifiers using precision-recall trade-off analysis.</p>
+        <div class="proj-tags">
+          <span class="tag tag-blue">Python</span>
+          <span class="tag tag-teal">Scikit-learn</span>
+          <span class="tag tag-purple">SMOTE</span>
+          <span class="tag tag-amber">Imbalanced Data</span>
+        </div>
+      </div>
+
+      <div class="proj-card">
+        <div class="proj-head">
+          <div class="proj-name">Car Rental Management System</div>
+          <span class="badge badge-web">Full-stack</span>
+        </div>
+        <p class="proj-desc">Built a full-stack web application using React.js, Node.js, Express.js, and MongoDB. Implemented JWT authentication, role-based access control, and RESTful APIs for end-to-end car rental workflows.</p>
+        <div class="proj-tags">
+          <span class="tag tag-blue">React.js</span>
+          <span class="tag tag-blue">Node.js</span>
+          <span class="tag tag-amber">MongoDB</span>
+          <span class="tag tag-teal">JWT</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+  <hr class="divider">
+
+  <!-- Education -->
+  <div class="section">
+    <div class="section-label">Education</div>
+    <div class="edu-row">
+      <div class="edu-icon">🎓</div>
+      <div>
+        <div class="edu-deg">B.Tech in Computer Science and Engineering</div>
+        <div class="edu-school">Vignan's Foundation for Science, Technology & Research (VFSTR) · Andhra Pradesh</div>
+        <div class="edu-year">2023 – 2027 &nbsp;·&nbsp; CGPA: 7.5 / 10</div>
+      </div>
+    </div>
+  </div>
+  <hr class="divider">
+
+  <!-- Certifications -->
+  <div class="section">
+    <div class="section-label">Certifications</div>
+    <div class="cert-grid">
+      <div class="cert-card">
+        <span class="cert-icon">🏅</span>
+        <div>
+          <div class="cert-name">Generative AI</div>
+          <div class="cert-by">Google Cloud</div>
+        </div>
+      </div>
+      <div class="cert-card">
+        <span class="cert-icon">🏅</span>
+        <div>
+          <div class="cert-name">Networking Academy</div>
+          <div class="cert-by">Cisco</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <hr class="divider">
+
+  <!-- Achievements -->
+  <div class="section">
+    <div class="section-label">Achievements</div>
+    <div class="achieve-list">
+      <div class="achieve-item"><span class="icon">🏆</span> Appreciation Certificate — College Hackathon 2025</div>
+      <div class="achieve-item"><span class="icon">💻</span> Active LeetCode practitioner with strong focus on algorithms and problem solving</div>
+      <div class="achieve-item"><span class="icon">👥</span> Coordinator, VOCODE College Fest — managed planning and cross-team collaboration</div>
+    </div>
+  </div>
+  <hr class="divider">
+
+  <!-- Contact -->
+  <div class="section">
+    <div class="section-label">Contact</div>
+    <div class="contact-row">
+      <div class="contact-item">✉ <a href="mailto:231fa04g23@gmail.com">231fa04g23@gmail.com</a></div>
+      <div class="contact-item">📞 +91-9060780399</div>
+      <div class="contact-item">⌨ <a href="https://github.com/randhirg23" target="_blank">GitHub</a></div>
+      <div class="contact-item">💼 <a href="https://www.linkedin.com/in/randhirg23/" target="_blank">LinkedIn</a></div>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
